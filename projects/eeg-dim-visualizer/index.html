@@ -82,8 +82,8 @@ permalink: /projects/eeg-dim-visualizer/
   }
 
   .eeg-dim-logo {
-    max-height: 58px;
-    max-width: 150px;
+    height: 58px;
+    width: 58px;
     object-fit: contain;
   }
 
@@ -239,6 +239,15 @@ permalink: /projects/eeg-dim-visualizer/
     line-height: 1.2;
   }
 
+  @media (max-width: 991.98px) {
+    .eeg-dim-logo-strip {
+      position: static;
+      transform: none;
+      justify-content: center;
+      margin-top: 1rem;
+    }
+  }
+
   @media (max-width: 767.98px) {
     .eeg-dim-title {
       font-size: 2rem;
@@ -253,14 +262,8 @@ permalink: /projects/eeg-dim-visualizer/
     }
 
     .eeg-dim-logo {
-      max-height: 46px;
-    }
-
-    .eeg-dim-logo-strip {
-      position: static;
-      transform: none;
-      justify-content: center;
-      margin-top: 1rem;
+      height: 46px;
+      width: 46px;
     }
 
     .eeg-dim-pipeline-grid {
@@ -296,12 +299,18 @@ permalink: /projects/eeg-dim-visualizer/
           src="{{ '/assets/images/badges/UMD.png' | relative_url }}"
           alt="University of Maryland logo"
         >
+        <img
+          class="eeg-dim-logo"
+          src="{{ '/assets/images/badges/Yale.svg' | relative_url }}"
+          alt="Yale University logo"
+        >
       </div>
     </div>
 
     <div class="text-center mb-4">
       <div class="eeg-dim-author-line mb-2">
         Yangfan Deng<sup>1,2</sup>,
+        Min Wu<sup>2</sup>,
         Hamad Albidah<sup>1</sup>,
         Helen X. Mao<sup>3</sup>,
         Ahmed Dallal<sup>1</sup>,
