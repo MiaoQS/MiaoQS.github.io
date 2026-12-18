@@ -7,7 +7,5 @@ pages:
   url: /publications
 - name: Projects
   url: /projects/
-- name: CV
-  url: /cv
 - name: Contact
   url: /showcase
